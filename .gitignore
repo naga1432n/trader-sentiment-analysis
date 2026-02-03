@@ -1,0 +1,15 @@
+# virtual env
+venv/
+.venv/
+
+# python cache
+_pycache_/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# windows/mac junk
+Thumbs.db
+.DS_Store
+
